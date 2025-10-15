@@ -40,7 +40,7 @@ Organize your dataset in the following structure under `data_dir`:
 
 Each scene should have the same filename base, e.g., `scene_001`, with different suffixes:
 - `_IMG.tif` – optical image  
-- `_BLG.tif` – building mask (optional)  
+- `_BLG.tif` – land cover masks (optional)  
 - `_AGL.tif` – nDSM height map
 
 
